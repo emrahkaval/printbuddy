@@ -8984,6 +8984,7 @@ export const api = {
     ip_address: string;
     serial_number?: string;
     access_code?: string;
+    bambu_monitor_only?: boolean;
   }) =>
     request<PrinterDiagnosticResult>('/printers/diagnostic', {
       method: 'POST',
